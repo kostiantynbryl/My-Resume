@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:53:19.175000+00:00",
+  "generated_at": "2026-12-07T16:57:52.988312+00:00",
   "user": {
     "login": "kostiantynbryl",
     "public_repos": 11,
@@ -12,14 +12,14 @@
       "language": "HTML",
       "stargazers_count": 0,
       "updated_at": "2026-11-09T13:52:50Z",
-      "pushed_at": "2026-11-23T15:57:18Z",
+      "pushed_at": "2026-11-30T16:53:22Z",
       "description": null,
       "homepage": null,
       "archived": false,
       "latest_commit": {
-        "sha": "671dbe2d43da",
+        "sha": "03fedd6425bf",
         "message": "build: refresh personal portfolio snapshot and social cards [skip ci]",
-        "url": "https://github.com/kostiantynbryl/My-Resume/commit/671dbe2d43da228e16fa81780e5a1c2489e5a5be"
+        "url": "https://github.com/kostiantynbryl/My-Resume/commit/03fedd6425bf6a1ae9b2285e87b43feb8d8c7a60"
       }
     },
     {
